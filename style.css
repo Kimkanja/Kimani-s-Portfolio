@@ -1841,3 +1841,13 @@ footer {
     outline: 2px solid var(--accent-blue);
     outline-offset: 2px;
 }
+
+@media (max-width: 480px) {
+    .timeline-item {
+        padding-left: 4rem !important;
+        padding-right: 0 !important;
+    }
+    .timeline-content {
+        padding: 1.25rem;
+    }
+}
